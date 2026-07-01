@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# local env files
+.env
+.env*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# caches
+.turbo/
+.vercel/
+__pycache__/
+*.pyc
+
+# local/non-app files from the workspace
+*.csv
+add_world_cup_2026_to_calendar.py
+requirements.txt

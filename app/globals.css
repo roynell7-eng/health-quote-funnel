@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f8f6f1;
+  color: #17202a;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+.field {
+  @apply w-full rounded-md border border-stone-300 bg-white px-3 py-3 text-sm text-ink outline-none transition focus:border-moss focus:ring-2 focus:ring-mint;
+}
+
+.label {
+  @apply text-sm font-medium text-ink;
+}
+
+.button-primary {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md bg-moss px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#3f5945] disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.button-secondary {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md border border-stone-300 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:bg-stone-50;
+}
